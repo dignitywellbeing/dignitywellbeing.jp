@@ -989,13 +989,54 @@ header nav a {
 </p>
 
 
-    <div class="hero-art" aria-label="GRACE AND WAY visual">
-         <div class="quote">
-  Your life.<br>
-  Your way.<br>
-  With grace.
-</div> 
-        </div>
+  <div class="hero-art" aria-label="GRACE AND WAY visual">
+
+  <div class="hero-description">
+    <strong>Grace Dialogue</strong><br>
+    年齢を重ねた方が、<br>
+    思い出や今の関心を一対一で語り合う、<br>
+    対面・オンラインのサービスです。
+  </div>
+
+  <div class="quote">
+    Your life.<br>
+    Your way.<br>
+    With grace.
+  </div>
+
+</div>
+
+<style>
+.hero-description {
+  position:absolute;
+  top:15%;
+  left:6%;
+  z-index:2;
+  color:#243746;
+  font-size:17px;
+  line-height:1.9;
+  text-align:left;
+}
+.hero-description strong {
+  font-family:Georgia, serif;
+  font-size:25px;
+  font-weight:400;
+}
+@media screen and (max-width:767px) {
+  .hero-description {
+    position:relative;
+    top:auto;
+    left:auto;
+    margin:16px;
+    padding:12px;
+    background:rgba(247,250,252,.9);
+    font-size:14px;
+  }
+  .hero-description strong {
+    font-size:20px;
+  }
+}
+</style>
 
       </div>
 
