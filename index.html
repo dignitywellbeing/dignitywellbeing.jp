@@ -1005,7 +1005,12 @@ max-width: var(--max) !important;
   </div>
 
 </div>
-
+<div class="hero-description-mobile">
+  <strong>Grace Dialogue</strong><br>
+  年齢を重ねた方が、思い出や今の関心を<br>
+  一対一で語り合う、<br>
+  対面・オンラインのサービスです。
+</div>
 <style>
 .hero-description {
   position:absolute;
@@ -1022,19 +1027,38 @@ max-width: var(--max) !important;
   font-size:25px;
   font-weight:400;
 }
+.hero-description-mobile {
+  display:none;
+}
+
 @media screen and (max-width:767px) {
+
   .hero-description {
-    position:relative;
-    top:auto;
-    left:auto;
-    margin:16px;
-    padding:12px;
-    background:rgba(247,250,252,.9);
-    font-size:14px;
+    display:none !important;
   }
-  .hero-description strong {
-    font-size:20px;
+
+  .hero-description-mobile {
+    display:block;
+    text-align:center;
+    color:#243746;
+    font-size:15px;
+    line-height:1.9;
+    margin:16px auto 8px;
+    padding:0 8px;
   }
+
+  .hero-description-mobile strong {
+    display:inline-block;
+    font-family:Georgia, serif;
+    font-size:24px;
+    font-weight:400;
+    margin-bottom:8px;
+  }
+
+  .hero-art .quote {
+    display:none;
+  }
+
 }
 </style>
 
